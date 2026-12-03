@@ -1,4 +1,12 @@
 services:
+  - icon: chart
+    number: "Nuevo"
+    role: "Desde Q4,500 · listo en 4 días"
+    primary: true
+    title: "IA Workflow para decidir tu publicidad en Meta"
+    description: "Configuro en tu computadora un asistente de IA conectado a Meta Ads y a un ERP de ventas, gastos e inventario que implemento por el mismo precio. Sabes cuánto te cuesta cada pedido y qué anuncio escalar o pausar. Incluye 15 días de acompañamiento."
+    tag: "IA · Meta Ads · ERP"
+    url: "/servicios/ia-workflow/"
   - icon: code
     number: "01"
     role: "Solución principal"

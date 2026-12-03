@@ -71,7 +71,11 @@
   "url": {{ page.url | absolute_url | jsonify }},
   "description": {{ page.description | jsonify }},
   "areaServed": { "@type": "Country", "name": "Guatemala" },
-  "provider": { "@id": "{{ '/#servicio-profesional' | absolute_url }}" }
+  {% if page.price %}"offers": {
+    "@type": "Offer",
+    "priceSpecification": { "@type": "PriceSpecification", "minPrice": {{ page.price | jsonify }}, "priceCurrency": {{ page.price_currency | default: "GTQ" | jsonify }} }
+  },
+  {% endif %}"provider": { "@id": "{{ '/#servicio-profesional' | absolute_url }}" }
 }
 </script>
 {% endif %}
@@ -99,8 +103,8 @@
     "@type": "Offer",
     "url": {{ page.trial_url | jsonify }},
     "price": "0",
-    "priceCurrency": "USD",
-    "description": "Prueba gratuita de 14 días sin tarjeta"
+    "priceCurrency": "GTQ",
+    "description": "Plan gratis para siempre, sin tarjeta. Planes pagos desde Q75 al mes."
   }
 }
 </script>

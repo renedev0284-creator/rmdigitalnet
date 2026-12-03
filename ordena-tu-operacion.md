@@ -75,7 +75,7 @@ faqs:
         <li>Finanzas y comisiones</li>
       </ul>
       <div class="announcement-facts" aria-label="Datos del producto">
-        <span>14 días gratis</span>
+        <span>Plan gratis para siempre</span>
         <span>Sin tarjeta</span>
         <span>Disponible en 7 países</span>
       </div>

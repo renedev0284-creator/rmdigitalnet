@@ -1,0 +1,50 @@
+{% comment %}
+  Bloque de oferta con precio, qué incluye, extra opcional y calendario.
+  Se arma desde page.offer en el front matter (ver servicios/ia-workflow.md).
+{% endcomment %}
+{% assign offer = page.offer %}
+<section id="oferta" class="home-section offer" aria-labelledby="offer-title" data-reveal>
+  <div class="section-heading">
+    <div>
+      <p class="section-kicker">{{ offer.kicker }}</p>
+      <h2 id="offer-title">{{ offer.title }}</h2>
+    </div>
+  </div>
+
+  <div class="offer-grid">
+    <div class="offer-price-card">
+      <p class="offer-price">
+        {% if offer.price_prefix %}<span class="offer-price-prefix">{{ offer.price_prefix }}</span>{% endif %}
+        <strong>{{ offer.price }}</strong>
+      </p>
+      {% if offer.price_note %}<p class="offer-price-note">{{ offer.price_note }}</p>{% endif %}
+      <ul class="offer-includes">
+        {% for item in offer.includes %}
+          <li><span class="hero-points-icon">{% include icon.html name="check" size=14 %}</span>{{ item }}</li>
+        {% endfor %}
+      </ul>
+      {% include whatsapp-button.html label="Quiero implementarlo" message=page.whatsapp_message %}
+    </div>
+
+    <div class="offer-side">
+      {% if offer.timeline %}
+        <p class="offer-side-title">{{ offer.timeline_title | default: "Cómo se entrega" }}</p>
+        <ol class="offer-timeline">
+          {% for step in offer.timeline %}
+            <li>
+              <span class="offer-when">{{ step.when }}</span>
+              <strong>{{ step.title }}</strong>
+              <p>{{ step.text }}</p>
+            </li>
+          {% endfor %}
+        </ol>
+      {% endif %}
+      {% if offer.extra_title %}
+        <div class="offer-extra">
+          <strong>{{ offer.extra_title }}</strong>
+          <p>{{ offer.extra_text }}</p>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

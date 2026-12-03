@@ -1,0 +1,33 @@
+{% comment %}
+  Tabla de planes desde page.plans (lista con name, price, period, alt, badge,
+  featured, items, url, cta). page.plans_kicker / plans_title / plans_note opcionales.
+{% endcomment %}
+<section id="planes" class="home-section offer plans" aria-labelledby="plans-title" data-reveal>
+  <div class="section-heading">
+    <div>
+      <p class="section-kicker">{{ page.plans_kicker | default: "Planes" }}</p>
+      <h2 id="plans-title">{{ page.plans_title }}</h2>
+    </div>
+    {% if page.plans_intro %}<p class="section-intro">{{ page.plans_intro }}</p>{% endif %}
+  </div>
+
+  <div class="plan-grid" data-stagger>
+    {% for plan in page.plans %}
+      <article class="plan-card{% if plan.featured %} plan-card--featured{% endif %}">
+        <div class="plan-head">
+          <h3>{{ plan.name }}</h3>
+          {% if plan.badge %}<span class="plan-badge">{{ plan.badge }}</span>{% endif %}
+        </div>
+        <p class="plan-price"><strong>{{ plan.price }}</strong>{% if plan.period %} <span>{{ plan.period }}</span>{% endif %}</p>
+        {% if plan.alt %}<p class="plan-alt">{{ plan.alt }}</p>{% endif %}
+        <ul class="offer-includes">
+          {% for item in plan.items %}
+            <li><span class="hero-points-icon">{% include icon.html name="check" size=14 %}</span>{{ item }}</li>
+          {% endfor %}
+        </ul>
+        {% if plan.url %}<a class="button {% if plan.featured %}button--primary{% else %}button--ghost{% endif %}" href="{{ plan.url }}" target="_blank" rel="noopener">{{ plan.cta | default: "Ver plan" }} {% include icon.html name="arrow-right" size=15 %}</a>{% endif %}
+      </article>
+    {% endfor %}
+  </div>
+  {% if page.plans_note %}<p class="plans-note">{{ page.plans_note }}</p>{% endif %}
+</section>

@@ -20,7 +20,7 @@ now_features:
   - "Catálogo y tracking"
   - "Finanzas y comisiones"
 now_facts:
-  - "14 días gratis"
+  - "Plan gratis para siempre"
   - "Sin tarjeta"
   - "Disponible en 7 países"
 now_url: "https://topoapp.net"
@@ -29,4 +29,18 @@ now_image: /assets/img/topoapp-dashboard.webp
 now_image_alt: "Centro de mando de TopoApp con pedidos por enviar y liquidar en un solo panel"
 now_image_width: 1600
 now_image_height: 251
+
+product2_status: "Producto propio · web, tienda, CRM y agenda"
+product2_title: "UpMiWeb: todo el ecosistema digital de tu negocio en un panel"
+product2_desc: "Constructor de webs y landing pages con tienda, recepción de pedidos, agenda de citas para clínicas, dentistas o salones, cotizaciones en línea y un CRM que te avisa de cada prospecto."
+product2_features:
+  - "Webs y landing pages"
+  - "Tienda y pedidos"
+  - "Citas y cotizaciones"
+  - "CRM con embudo"
+product2_facts:
+  - "Desde Q99 al mes"
+  - "Sin comisión por venta"
+  - "Sin plazos forzosos"
+product2_url: "https://upmiweb.com"
 ---

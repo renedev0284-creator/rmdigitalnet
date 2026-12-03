@@ -35,7 +35,7 @@ layout: default
         <div class="section-heading">
           <div>
             <p class="section-kicker">La propuesta, llevada a la práctica</p>
-            <h2 id="announcements-title">Un sistema propio para controlar una operación completa</h2>
+            <h2 id="announcements-title">Productos propios, construidos y en producción</h2>
           </div>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -68,6 +68,28 @@ layout: default
             </div>
           </div>
         </article>
+        {% if page.product2_title %}
+          <article class="announcement-card announcement-card--compact">
+            <div class="announcement-copy">
+              <div class="announcement-meta">
+                <span class="status-dot" aria-hidden="true"></span>
+                {{ page.product2_status }}
+              </div>
+              <h3>{{ page.product2_title }}</h3>
+              <p>{{ page.product2_desc }}</p>
+              <ul class="announcement-features" aria-label="Funciones principales">
+                {% for feature in page.product2_features %}<li>{{ feature }}</li>{% endfor %}
+              </ul>
+              <div class="announcement-facts" aria-label="Datos del producto">
+                {% for fact in page.product2_facts %}<span>{{ fact }}</span>{% endfor %}
+              </div>
+              <div class="announcement-actions">
+                <a class="button button--primary" href="{{ '/proyectos/upmiweb/' | relative_url }}">Conocer UpMiWeb {% include icon.html name="arrow-right" size=15 %}</a>
+                <a class="text-link" href="{{ page.product2_url }}" target="_blank" rel="noopener">Abrir UpMiWeb</a>
+              </div>
+            </div>
+          </article>
+        {% endif %}
       </section>
 
       <section id="servicios" class="home-section services" aria-labelledby="services-title" data-reveal>

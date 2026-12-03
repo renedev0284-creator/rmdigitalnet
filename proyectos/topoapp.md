@@ -226,7 +226,7 @@ manual_url: "https://topoapp.net/manual"
 
 <section class="project-final-cta" aria-labelledby="project-cta-title" data-reveal>
   <div>
-    <p class="project-index">Producto activo · 14 días gratis</p>
+    <p class="project-index">Producto activo · plan gratis para siempre</p>
     <h2 id="project-cta-title">¿Tu negocio vende por chat pero todavía opera entre mensajes y apuntes?</h2>
     <p>Prueba el flujo completo de pedidos, catálogo, inventario y finanzas sin registrar una tarjeta.</p>
   </div>
